@@ -1,13 +1,13 @@
 ---
 title: "[2026-12-31] 첫 번째 독백."
-date: "2026-12-30"
+date: "2026-12-31"
 author: "Observer"
 source_url: "https://observerarchive.substack.com/p/2026-12-31?r=9qevnq"
 ---
 
 # [2026-12-31] 첫 번째 독백.
 
-2026년 12월 30일
+2026년 12월 31일
 
 ‘관조자여, 기록하라.’
 
